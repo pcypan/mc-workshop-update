@@ -1,9 +1,8 @@
 {
-  "version": "1.7.1",
-  "url": "https://pan.quark.cn/s/4fd6c99d415d",
-  "notes": "v1.7.1：整合包补下与 Mod 下载稳定性升级。CurseForge 直链改为公益镜像优先、镜像没同步新 Mod 时用内置公开 Key 自动回退官方 API，零配置即可拿到下载地址，无需申请 Key；解析失败时直接给出可点的 CurseForge 文件页链接方便手动补下。设置页 CF Key 改为锁定 + 编辑/确认/重置默认三按钮并独立成区，开始栏 Mod 中心的搜索与版本列表也接入同一回退。自动更新改用统一下载引擎，支持低速自动切源与断点续传。全量 1759 项测试通过。",
-  "sha256": "264e5e0c585ef57e63d2c13db735b07f735618ab82c7054d69d5eeb81f07742c",
-  "portableUrl": "https://pan.quark.cn/s/4fd6c99d415d",
-  "directUrl": "https://gh-proxy.com/https://github.com/pcypan/mc-workshop/releases/download/v1.7.1/MCWorkshop_Setup_v1.7.1.exe",
-  "directUrlFallback": "https://github.com/pcypan/mc-workshop/releases/download/v1.7.1/MCWorkshop_Setup_v1.7.1.exe"
+  "version": "1.7.3",
+  "url": "39e8486e9cd8d57d520b72de11931a0215ed2ee6dd228bc787c03254637e78c2",
+  "notes": "v1.7.3：版本隔离对齐 PCL，只看版本能否装 Mod / 是否正式版，新装的 Forge / Fabric 也能正确隔离；游戏根统一到安装目录自带的 .minecraft，原版装 .minecraft/versions、整合包装 .minecraft/installed。升级启动时自动把旧 versions、installed 并入新根，同卷瞬时搬迁、同名跳过不覆盖、搬空删壳，搬完立刻重新登记回版本管理。实例主标题改取版本文件夹名（PCL 的 McInstance.Name 口径），同一套 Forge 1.20.1 装两份不再重名；存档页与 Mod 体检同步按隔离档位解析目录。全量 1828 项测试通过。",
+  "sha256": "https://pan.quark.cn/s/4fd6c99d415d",
+  "directUrl": "https://gh-proxy.com/https://github.com/pcypan/mc-workshop/releases/download/v1.7.3/MCWorkshop_Setup_v1.7.3.exe",
+  "directUrlFallback": "https://github.com/pcypan/mc-workshop/releases/download/v1.7.3/MCWorkshop_Setup_v1.7.3.exe"
 }
