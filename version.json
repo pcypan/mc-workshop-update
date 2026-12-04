@@ -1,9 +1,7 @@
 {
-  "version": "1.7.4",
+  "version": "1.7.8",
   "url": "https://pan.quark.cn/s/4fd6c99d415d",
-  "notes": "v1.7.4：跨启动器 LAN 联机升级，可与陶瓦（Terracotta）等启动器的 26.x 原版世界互通。一键联机改用 LAN 发现模式，联机时自动关闭离线皮肤注入以规避原版服务端拒绝；房客端新增本机 LAN 广播代理，即使 EasyTier 不转发组播也能在多人列表看到房主世界；新增「EasyTier 广播中继」可选开关。修复 MC 26.x 官方版本的 log4j 配置路径与单人启动参数问题。版本管理改用 PCL 实例边界，整合包内多版本不再显示成同名重复；启动器标识写真实版本、崩溃分析纳入 JVM 现场、自动回收过期 natives、内存按模组数推荐、联机模组清单比对。新安装默认外观改为冷灰底色 + 强调蓝（老用户配色不变）。全量 1877 项测试通过。",
-  "sha256": "ce5b100c008fe53ce7d46d0eb13f8c7ad021488abfb37b11c0f8aa23bff0f0ed",
-  "portableUrl": "https://pan.quark.cn/s/4fd6c99d415d",
-  "directUrl": "https://gh-proxy.com/https://github.com/pcypan/mc-workshop/releases/download/v1.7.4/MCWorkshop_Setup_v1.7.4.exe",
-  "directUrlFallback": "https://github.com/pcypan/mc-workshop/releases/download/v1.7.4/MCWorkshop_Setup_v1.7.4.exe"
+  "notes": "v1.7.8：修复一键联机「进不去」的两处根因——房客在还没发现房主节点时会误连本机虚拟 IP（等于连自己，必然失败），房主手填端口又与游戏随机端口不一致，导致多人列表点进去连接失败。现在房客只连联机中心或房主节点，房主每 5 秒嗅一次 LAN 广播自动同步真实端口，连接失败会把真实 socket 原因写进运行日志。进入联机页自动检测 EasyTier 组件，缺失直接弹安装引导，装完即可建房。联机组件移除 WinDivert 内核驱动与 Packet.dll，显著降低杀软「风险工具」误报，并随包附首次运行说明。Java 安装目录不可写（errno=5）时自动回退到可写位置，不再启动失败。联机页新增使用流程卡，首次进入自动展开。全量 1979 项测试通过。",
+  "directUrl": "https://gh-proxy.com/https://github.com/pcypan/mc-workshop/releases/download/v1.7.8/MCWorkshop_Setup_v1.7.8.exe",
+  "directUrlFallback": "https://github.com/pcypan/mc-workshop/releases/download/v1.7.8/MCWorkshop_Setup_v1.7.8.exe"
 }
