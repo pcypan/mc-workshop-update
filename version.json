@@ -2,7 +2,7 @@
   "version": "1.7.8",
   "url": "https://pan.quark.cn/s/4fd6c99d415d",
   "notes": "v1.7.8：修复一键联机「进不去」的两处根因——房客在还没发现房主节点时会误连本机虚拟 IP（等于连自己，必然失败），房主手填端口又与游戏随机端口不一致，导致多人列表点进去连接失败。现在房客只连联机中心或房主节点，房主每 5 秒嗅一次 LAN 广播自动同步真实端口，连接失败会把真实 socket 原因写进运行日志。进入联机页自动检测 EasyTier 组件，缺失直接弹安装引导，装完即可建房。联机组件移除 WinDivert 内核驱动与 Packet.dll，显著降低杀软「风险工具」误报，并随包附首次运行说明。Java 安装目录不可写（errno=5）时自动回退到可写位置，不再启动失败。联机页新增使用流程卡，首次进入自动展开。全量 1979 项测试通过。",
-  "sha256": "5b646227a0fadd0abe086cbb587f5fdd4dc6662d5febef4e30504a03d90b43b2",
+  "sha256": "7e35b56164604e9f0053b107fd6052f7f97a650e5f3ed92cbe21f0fe9f4a1206",
   "portableUrl": "https://pan.quark.cn/s/4fd6c99d415d",
   "directUrl": "https://gh-proxy.com/https://github.com/pcypan/mc-workshop/releases/download/v1.7.8/MCWorkshop_Setup_v1.7.8.exe",
   "directUrlFallback": "https://github.com/pcypan/mc-workshop/releases/download/v1.7.8/MCWorkshop_Setup_v1.7.8.exe"
