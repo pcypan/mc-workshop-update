@@ -1,7 +1,8 @@
 {
-  "version": "1.5.1",
-  "url": "https://pan.quark.cn/s/4fd6c99d415d",
+  "version": "1.7.27",
+  "url": "dfbb2ee060fc51d5017d62d9db8328abcf7db596155fcd714f8e9a350f3f126c",
   "notes": "v1.7.27：品牌更名为「MC 汉化启动器」（原「MC 模组工坊」），约 40 处界面文案、导出文件名、窗口标题、崩溃诊断头、皮肤服务、局域网房间 motd 同步更新，功能与数据完全兼容，老用户升级不需要迁移。安装目录改用纯英文：全新安装装到 %LOCALAPPDATA%\\MCWorkshop（原先带中文的目录会触发部分启动器与 Java 的路径问题），数据目录默认改为 %APPDATA%\\MCWorkshop；已装用户覆盖安装沿用注册表记录的旧目录，历史数据目录（com.example、MC 模组汉化器、MC 模组工坊）继续保留探测，老用户数据零迁移。安装向导在「选择目标位置」点下一步时，若路径含中文、空格或特殊字符会弹窗提醒（可继续，不强阻），完成页追加提醒「游戏实例与整合包也请安装到纯英文路径」。便携版包名同步改为「MC汉化启动器_便携版_v1.7.27.zip」，包内 README 同步更名。延续 v1.7.26 的 CurseForge 汉化包清单裁剪修复：重打包时剔除与 overrides 内同名文件的 files 条目，杜绝第三方启动器按清单下载原版 Mod 覆盖汉化。测试：新增 CF 清单裁剪与数据目录解析用例，全量 2273 项测试通过。",
+  "sha256": "https://pan.quark.cn/s/4fd6c99d415d",
   "directUrl": "https://gh-proxy.com/https://github.com/pcypan/mc-workshop/releases/download/v1.7.27/MCWorkshop_Setup_v1.7.27.exe",
   "directUrlFallback": "https://github.com/pcypan/mc-workshop/releases/download/v1.7.27/MCWorkshop_Setup_v1.7.27.exe"
 }
