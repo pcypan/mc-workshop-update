@@ -1,9 +1,9 @@
 {
-  "version": "1.7.41",
+  "version": "1.7.42",
   "url": "https://pan.quark.cn/s/4fd6c99d415d",
-  "notes": "v1.7.41：内置 i18n-dict 社区标准词库并接入在线标准译文。",
-  "sha256": "6ef2218ef978d21f80940871755e75afdceab46d0e7b80e8206ffb1c78dda714",
+  "notes": "v1.7.42：离线皮肤库支持批量导入，接入 Namemc 与正版玩家皮肤。① 离线皮肤管理新增「批量导入」按钮，一次可粘入多行：正版玩家昵称 / Namemc 皮肤页链接 / 官方纹理直链 / 其它皮肤站的 PNG 图片地址；② 昵称走 Mojang 公开档案接口取皮肤+披风，Namemc 链接里的 hash 就是官方纹理 SHA256，粘链接等于直连官方，不受档案接口每分钟 1 次限流；③ 提供 Namemc 中文站 / MinecraftSkins / NovaSkin / SkinCraft 一键跳转按钮，用户自己挑站源；④ 批量结果自动接入离线皮肤库，只导入 1 张时自动设为当前皮肤；⑤ PNG 按 SHA-256 去重，接受 64×32 / 64×64 / 64×128。全量 2521 项测试通过。",
+  "sha256": "6a2634a426a551a6f6df1e3f4711089748c54cf2f0e977b7fbbc3bf19e794e80",
   "portableUrl": "https://pan.quark.cn/s/4fd6c99d415d",
-  "directUrl": "https://gh-proxy.com/https://github.com/pcypan/mc-workshop/releases/download/v1.7.41/MCWorkshop_Setup_v1.7.41.exe",
-  "directUrlFallback": "https://github.com/pcypan/mc-workshop/releases/download/v1.7.41/MCWorkshop_Setup_v1.7.41.exe"
+  "directUrl": "https://gh-proxy.com/https://github.com/pcypan/mc-workshop/releases/download/v1.7.42/MCWorkshop_Setup_1.7.42.exe",
+  "directUrlFallback": "https://github.com/pcypan/mc-workshop/releases/download/v1.7.42/MCWorkshop_Setup_1.7.42.exe"
 }
