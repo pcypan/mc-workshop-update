@@ -1,7 +1,8 @@
 {
-  "version": "1.7.43",
-  "url": "https://gh-proxy.com/https://github.com/pcypan/mc-workshop/releases/download/v1.7.43/MCWorkshop_Setup_v1.7.43.exe",
-  "notes": "v1.7.43：内置皮肤全面自研，剔除全部外部抓取皮肤，新增 100 款知名角色原创演绎皮肤。① 移除早期从第三方站点抓取的 58 张皮肤，内置资源不再含任何外部素材，可自由分发；② 新增 100 款角色皮肤 + 24 张披风，分「日漫风格 30 / 超英风格 25 / 游戏主角 25 / 动画经典 20」四个分类，皮肤页按新分类自动分组；③ 版权按原创演绎处理——不使用任何原作角色名、作品名、商标名，不复刻官方 Logo 与标志物，仅用配色气质 + 轮廓剪影 + 抽象几何标志物做风格暗示，不含真人肖像；④ 渲染管线四处关键修复：接缝描边改两遍扫描（此前黑边连锁扩散会把整块区域刷成 #0a090e，有角色整张脸变黑）、描边阈值参数化（ramp 模式 0.34）、外层衣物补色阶分支（此前会盖掉内层纹理导致身体纯色）、披风补色阶/噪声/描边（2-3 色提升到 58-86 色）；⑤ 配方新增三套自适应兜底：明度下限、眼睛对比度、下巴对比度，以及 visor 面罩与眉毛互斥；⑥ 新增两套皮肤体检脚本，可疑皮肤 144 张清零、外观问题 65 项清零，平均颜色数 363.5 → 516.5。现内置 154 张皮肤（classic 82 + slim 72）+ 38 张披风，全量 2540 项测试通过。",
-  "directUrl": "https://gh-proxy.com/https://github.com/pcypan/mc-workshop/releases/download/v1.7.43/MCWorkshop_Setup_v1.7.43.exe",
-  "directUrlFallback": "https://github.com/pcypan/mc-workshop/releases/download/v1.7.43/MCWorkshop_Setup_v1.7.43.exe"
+  "version": "1.7.45",
+  "url": "79e2bab34ce45cb9b6ea96935ff76269985726c8938761231d9c907cd45d387a",
+  "notes": "https://gh-proxy.com/https://github.com/pcypan/mc-workshop/releases/download/v1.7.45/MCWorkshop_Setup_v1.7.45.exe",
+  "sha256": "https://pan.quark.cn/s/4fd6c99d415d",
+  "directUrl": "https://github.com/pcypan/mc-workshop/releases/download/v1.7.45/MCWorkshop_Setup_v1.7.45.exe",
+  "directUrlFallback": "https://github.com/pcypan/mc-workshop/releases/download/v1.7.45/MCWorkshop_Setup_v1.7.45.exe"
 }
