@@ -1,8 +1,9 @@
 {
   "version": "1.10.15",
   "url": "https://pan.quark.cn/s/4fd6c99d415d",
-  "notes": "35a3018abf29bf6eaaf6754d1517b44dcd7315df8e154ff2a623c55017028276",
+  "notes": "v1.10.15：1）内置 250 张皮肤按新管线全量重绘（帽子轮/腿/手臂/躯干四项一起生效），帽子、袖子、裤腿与躯干外层的形态首次与真人皮肤分布对齐；2）「25% 不画外层头」的抽签收窄到只对自动头发生效，硬质头饰（厨师帽、兜帽、头盔）不再被统计手段删掉，内置库外层头为空的张数从 81 张降到 26 张；3）四款奥特曼皮肤改由独立脚本逐像素直出：头盔留脸窗、中央鳍通到后脑、胸口 2×2 彩色计时器、红色分档压在指定行列；4）皮肤生成器界面文案对齐：顶部横幅与教程不再误写「全程不生成参考图」，接口配置区去掉裸露的 Markdown 星号，教程里已不存在的「只做头像」入口改为指向皮肤编辑/手动绘制。以上改动全部在本地完成，不额外调用接口、不增加费用。",
   "sha256": "https://pan.quark.cn/s/4fd6c99d415d",
+  "portableUrl": "35a3018abf29bf6eaaf6754d1517b44dcd7315df8e154ff2a623c55017028276",
   "directUrl": "https://gh-proxy.com/https://github.com/pcypan/mc-workshop/releases/download/v1.10.15/MCWorkshop_Setup_v1.10.15.exe",
   "directUrlFallback": "https://github.com/pcypan/mc-workshop/releases/download/v1.10.15/MCWorkshop_Setup_v1.10.15.exe"
 }
